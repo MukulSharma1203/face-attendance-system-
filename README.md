@@ -1,6 +1,6 @@
 # Face Attendance System
 
-This is the current desktop version of the project.
+This is the current desktop version of the project
 
 It uses:
 - Tkinter for the main app UI
